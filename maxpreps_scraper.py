@@ -549,11 +549,11 @@ def format_match(
         stream_tag = _bold_text(f"Live_Stream_{tag_a}_vs_{tag_b}")
         return (
             
-            f"=============================="
+            "==============================\n"
             f"{team_a} vs {team_b}\n"
             f"{mascot_line}\n"
             f"⏰ : {game_time}\n"
-            f"=============================="
+            "==============================\n"
         )
     _ = tanggal  # kompatibilitas pemanggil
     if style == "compact":
