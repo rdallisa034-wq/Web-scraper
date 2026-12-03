@@ -548,14 +548,13 @@ def format_match(
         tag_b = team_b.replace(" ", "_")
         stream_tag = _bold_text(f"Live_Stream_{tag_a}_vs_{tag_b}")
         return (
-            f"{_bold_text('It\'s Game Day')}\n"
-            f"{title}\n"
+            
+            
             f"{team_a} vs {team_b}\n"
             f"{mascot_line}\n"
-            f"📅 : {tanggal}\n"
+            
             f"⏰ : {game_time}\n"
-            f"{_bold_text('Game Will Be Streamed Live On')} : {live}\n"
-            f"#{stream_tag}\n\n"
+            
         )
     _ = tanggal  # kompatibilitas pemanggil
     if style == "compact":
